@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Italian on (C|B)ook</title>
-    <link>https://empijei.science/cooking/cuisine/italian/</link>
+    <link>https://empijei.github.io/cooking/cuisine/italian/</link>
     <description>Recent content in Italian on (C|B)ook</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <lastBuildDate>Mon, 07 Sep 2020 19:07:40 +0200</lastBuildDate>
     
-	<atom:link href="https://empijei.science/cooking/cuisine/italian/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://empijei.github.io/cooking/cuisine/italian/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Risotto</title>
-      <link>https://empijei.science/cooking/recipes/risotto/</link>
+      <link>https://empijei.github.io/cooking/recipes/risotto/</link>
       <pubDate>Mon, 07 Sep 2020 19:07:40 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/recipes/risotto/</guid>
+      <guid>https://empijei.github.io/cooking/recipes/risotto/</guid>
       <description>Doses are per person, I suggest making it for at least two people.
 Flavors Flavors can be composed, like sausage and mushrooms or sausage and saffron, let your fantasy guide you.
  Saffron (use red wine with tannins like salice, primitivo or any non-sweet red wine) Sausage (in this case add the sausage 5 minutes before the end) Squid ink Pumpkin Zucchini and shrimps Cheeses Radicchio  </description>
@@ -24,10 +24,10 @@ Flavors Flavors can be composed, like sausage and mushrooms or sausage and saffr
     
     <item>
       <title>Crema Pasticcera [~Custard]</title>
-      <link>https://empijei.science/cooking/recipes/crema-pasticcera/</link>
+      <link>https://empijei.github.io/cooking/recipes/crema-pasticcera/</link>
       <pubDate>Fri, 04 Sep 2020 19:06:48 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/recipes/crema-pasticcera/</guid>
+      <guid>https://empijei.github.io/cooking/recipes/crema-pasticcera/</guid>
       <description>IMPORTANT NOTE Be careful when you reheat the mix: it will take a while for it to change viscosity, but it will happen very quickly. If you are not quick enough to take it off the heat you might end up with scrambled eggs. If that happens you can still blend the mix but it will not have the right consistency.
 Make also sure to constantly whisk, otherwise your custard will burn or make lumps.</description>
     </item>

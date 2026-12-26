@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>vegan on (C|B)ook</title>
-    <link>https://empijei.science/cooking/tags/vegan/</link>
+    <link>https://empijei.github.io/cooking/tags/vegan/</link>
     <description>Recent content in vegan on (C|B)ook</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <lastBuildDate>Mon, 07 Sep 2020 19:07:40 +0200</lastBuildDate>
     
-	<atom:link href="https://empijei.science/cooking/tags/vegan/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://empijei.github.io/cooking/tags/vegan/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Risotto</title>
-      <link>https://empijei.science/cooking/recipes/risotto/</link>
+      <link>https://empijei.github.io/cooking/recipes/risotto/</link>
       <pubDate>Mon, 07 Sep 2020 19:07:40 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/recipes/risotto/</guid>
+      <guid>https://empijei.github.io/cooking/recipes/risotto/</guid>
       <description>Doses are per person, I suggest making it for at least two people.
 Flavors Flavors can be composed, like sausage and mushrooms or sausage and saffron, let your fantasy guide you.
  Saffron (use red wine with tannins like salice, primitivo or any non-sweet red wine) Sausage (in this case add the sausage 5 minutes before the end) Squid ink Pumpkin Zucchini and shrimps Cheeses Radicchio  </description>
@@ -24,10 +24,10 @@ Flavors Flavors can be composed, like sausage and mushrooms or sausage and saffr
     
     <item>
       <title>Panzanella [alla Norma]</title>
-      <link>https://empijei.science/cooking/recipes/panzanella/</link>
+      <link>https://empijei.github.io/cooking/recipes/panzanella/</link>
       <pubDate>Thu, 03 Sep 2020 14:50:10 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/recipes/panzanella/</guid>
+      <guid>https://empijei.github.io/cooking/recipes/panzanella/</guid>
       <description>Panzanella is a good way to put your stale bread to good use: nothing goes to waste!
 The two optional ingredients are not from the original recipe, but they are a twist I added.
 Keep in mind that ingredients and quantities are just a suggestion: feel free to customize this recipe as much as you like!</description>
@@ -35,10 +35,10 @@ Keep in mind that ingredients and quantities are just a suggestion: feel free to
     
     <item>
       <title>Pesto</title>
-      <link>https://empijei.science/cooking/recipes/pesto/</link>
+      <link>https://empijei.github.io/cooking/recipes/pesto/</link>
       <pubDate>Thu, 03 Sep 2020 11:02:31 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/recipes/pesto/</guid>
+      <guid>https://empijei.github.io/cooking/recipes/pesto/</guid>
       <description>Preservation Pesto can be preserved in the fridge for a few days and can be frozen if necessary. I personally use an ice-cube mold so I can have pesto-cubes to unfreeze when needed.
 Vegan For a 🌿vegan🌿 alternative to the recipe replace both parmigiano and pecorino with finely ground cashew nuts.
 Faster For a faster alternative you can put all ingredients in a food processor.</description>

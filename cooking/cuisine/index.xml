@@ -2,102 +2,102 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Cuisine on (C|B)ook</title>
-    <link>https://empijei.science/cooking/cuisine/</link>
+    <link>https://empijei.github.io/cooking/cuisine/</link>
     <description>Recent content in Cuisine on (C|B)ook</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 13 Nov 2020 10:02:57 +0100</lastBuildDate>
     
-	<atom:link href="https://empijei.science/cooking/cuisine/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://empijei.github.io/cooking/cuisine/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Rob</title>
-      <link>https://empijei.science/cooking/cuisine/rob/</link>
+      <link>https://empijei.github.io/cooking/cuisine/rob/</link>
       <pubDate>Fri, 13 Nov 2020 10:02:57 +0100</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/rob/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/rob/</guid>
       <description></description>
     </item>
     
     <item>
       <title>swiss</title>
-      <link>https://empijei.science/cooking/cuisine/swiss/</link>
+      <link>https://empijei.github.io/cooking/cuisine/swiss/</link>
       <pubDate>Sun, 11 Oct 2020 11:59:17 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/swiss/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/swiss/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Italy</title>
-      <link>https://empijei.science/cooking/cuisine/italy/</link>
+      <link>https://empijei.github.io/cooking/cuisine/italy/</link>
       <pubDate>Thu, 24 Sep 2020 15:04:45 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/italy/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/italy/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Sweden</title>
-      <link>https://empijei.science/cooking/cuisine/sweden/</link>
+      <link>https://empijei.github.io/cooking/cuisine/sweden/</link>
       <pubDate>Tue, 08 Sep 2020 18:46:14 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/sweden/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/sweden/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Lazio</title>
-      <link>https://empijei.science/cooking/cuisine/lazio/</link>
+      <link>https://empijei.github.io/cooking/cuisine/lazio/</link>
       <pubDate>Tue, 08 Sep 2020 12:52:52 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/lazio/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/lazio/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Italian</title>
-      <link>https://empijei.science/cooking/cuisine/italian/</link>
+      <link>https://empijei.github.io/cooking/cuisine/italian/</link>
       <pubDate>Mon, 07 Sep 2020 19:07:40 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/italian/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/italian/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Liguria</title>
-      <link>https://empijei.science/cooking/cuisine/liguria/</link>
+      <link>https://empijei.github.io/cooking/cuisine/liguria/</link>
       <pubDate>Fri, 04 Sep 2020 14:51:54 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/liguria/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/liguria/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Misc</title>
-      <link>https://empijei.science/cooking/cuisine/misc/</link>
+      <link>https://empijei.github.io/cooking/cuisine/misc/</link>
       <pubDate>Fri, 04 Sep 2020 12:42:48 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/misc/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/misc/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Toscana</title>
-      <link>https://empijei.science/cooking/cuisine/toscana/</link>
+      <link>https://empijei.github.io/cooking/cuisine/toscana/</link>
       <pubDate>Thu, 03 Sep 2020 14:50:10 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/toscana/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/toscana/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Sicilia</title>
-      <link>https://empijei.science/cooking/cuisine/sicilia/</link>
+      <link>https://empijei.github.io/cooking/cuisine/sicilia/</link>
       <pubDate>Thu, 03 Sep 2020 14:31:12 +0200</pubDate>
       
-      <guid>https://empijei.science/cooking/cuisine/sicilia/</guid>
+      <guid>https://empijei.github.io/cooking/cuisine/sicilia/</guid>
       <description></description>
     </item>
     
