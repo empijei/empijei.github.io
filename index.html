@@ -1,94 +1,295 @@
 <!doctype html>
-<html>
+<html lang="en">
 
 <head>
 	<meta charset="utf-8">
-	<title>Roberto Clapis - empijei.github.io </title>
+	<title>Roberto Clapis - empijei.github.io</title>
 	<meta name="description" content="Personal site of Roberto Clapis">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@500&display=swap"
-		rel="stylesheet">
-	<style type="text/css" media="screen">
-		* {
-			padding: 0;
+	<meta name="theme-color" content="#121212">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--bg: #121212;
+			--surface: #181a1e;
+			--surface-hover: #1e2228;
+			--border: #282d35;
+			--text: #eceff4;
+			--text-muted: #9aa3b2;
+			--cyan: #00add8;
+			--cyan-light: #5dc9e2;
+			--font-mono: 'Fira Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+			--font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+		}
+
+		*,
+		*::before,
+		*::after {
+			box-sizing: border-box;
 			margin: 0;
+			padding: 0;
 		}
 
-		html,
+		html {
+			color-scheme: dark;
+			-webkit-font-smoothing: antialiased;
+		}
+
 		body {
-			height: 100%;
+			min-height: 100svh;
+			background-color: var(--bg);
+			color: var(--text);
+			font-family: var(--font-mono);
+			line-height: 1.6;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			padding: clamp(2rem, 6vw, 4rem) clamp(1.25rem, 5vw, 2rem);
+		}
+
+		main {
 			width: 100%;
+			max-width: 680px;
+			margin: 0 auto;
 		}
 
-		body {
-			font-family: 'Fira Mono', monospace;
-			display: table;
-			background-color: #121212;
+		header {
+			margin-bottom: 1.75rem;
 		}
 
-		#container {
-			color: #00ADD8;
-			display: table-cell;
-			vertical-align: middle;
-			text-align: center;
+		h1 {
+			font-size: clamp(1.5rem, 4vw, 2rem);
+			font-weight: 500;
+			letter-spacing: -0.02em;
+			color: var(--text);
+			margin-bottom: 0.65rem;
 		}
 
-		#inner {
-			display: inline-block;
-			padding: 1rem;
+		h1 .handle {
+			color: var(--cyan);
 		}
 
-		#inner>p {
-			display: block;
-			font-size: 1rem;
-			padding: 0.3rem 0;
+		.bio {
+			font-size: 0.98rem;
+			color: var(--text-muted);
 		}
 
-		ul {
-			display: inline-block;
-			padding: 0.6rem 0 0.3rem 0;
+		nav.links {
+			margin-bottom: 2.75rem;
 		}
 
-		li {
+		nav.links ul {
 			list-style: none;
-			margin: 0 0.3rem;
-			float: left;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.35rem 1.35rem;
+		}
+
+		nav.links a {
+			color: var(--cyan-light);
+			font-size: 1.05rem;
 			text-decoration: underline;
+			text-decoration-color: rgba(93, 201, 226, 0.45);
+			text-underline-offset: 0.25em;
+			text-decoration-thickness: 1px;
+			padding: 0.2rem 0;
+			display: inline-block;
+			transition: color 0.15s ease, text-decoration-color 0.15s ease;
 		}
 
-		li>a {
-			color: #5DC9E2;
-			font-size: 1.3rem;
-			letter-spacing: 0.1em;
+		nav.links a:hover,
+		nav.links a:focus-visible {
+			color: var(--text);
+			text-decoration-color: var(--cyan);
+			outline: none;
+		}
+
+		nav.links a:focus-visible {
+			outline: 2px solid var(--cyan);
+			outline-offset: 4px;
+			border-radius: 2px;
+		}
+
+		.apps {
+			border-top: 1px solid var(--border);
+			padding-top: 2rem;
+		}
+
+		.apps-heading {
+			font-size: 0.8rem;
+			font-weight: 500;
+			text-transform: uppercase;
+			letter-spacing: 0.12em;
+			color: var(--text-muted);
+			margin-bottom: 1rem;
+		}
+
+		.app-grid {
+			list-style: none;
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+			gap: 0.9rem;
+		}
+
+		.app-card {
+			display: flex;
+			flex-direction: column;
+			gap: 0.65rem;
+			height: 100%;
+			padding: 1.15rem 1.2rem;
+			background-color: var(--surface);
+			border: 1px solid var(--border);
+			border-radius: 10px;
+			color: inherit;
 			text-decoration: none;
-			display: block;
-			padding: 0.9rem 1rem;
+			transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
 		}
 
-		li>a:hover {
-			background-color: #000;
+		.app-card:hover,
+		.app-card:focus-visible {
+			background-color: var(--surface-hover);
+			border-color: var(--cyan);
+			transform: translateY(-1px);
+			outline: none;
+		}
+
+		.app-card:focus-visible {
+			box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--cyan);
+		}
+
+		.app-card-header {
+			display: flex;
+			align-items: center;
+			gap: 0.65rem;
+		}
+
+		.app-icon {
+			width: 32px;
+			height: 32px;
+			border-radius: 7px;
+			background-color: rgba(0, 173, 216, 0.12);
+			color: var(--cyan-light);
+			display: grid;
+			place-items: center;
+			flex-shrink: 0;
+		}
+
+		.app-title {
+			font-size: 1rem;
+			font-weight: 500;
+			color: var(--text);
+			flex: 1;
+		}
+
+		.app-arrow {
+			color: var(--text-muted);
+			font-size: 0.95rem;
+			transition: color 0.15s ease, transform 0.15s ease;
+		}
+
+		.app-card:hover .app-arrow,
+		.app-card:focus-visible .app-arrow {
+			color: var(--cyan-light);
+			transform: translate(2px, -2px);
+		}
+
+		.app-blurb {
+			font-family: var(--font-sans);
+			font-size: 0.9rem;
+			line-height: 1.5;
+			color: var(--text-muted);
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.app-card,
+			.app-arrow,
+			nav.links a {
+				transition: none;
+			}
 		}
 	</style>
 </head>
 
 <body>
-	<div id="container">
-		<div id="inner">
-			<p>I am Roberto (empijei) Clapis.</p>
-			<p>I 💛 cooking 🍳, parallel programming ⇄ and security 🛡️.</p>
+	<main>
+		<header>
+			<h1>Roberto <span class="handle">(empijei)</span> Clapis</h1>
+			<p class="bio">I 💛 cooking 🍳, parallel programming ⇄ and security 🛡️.</p>
+		</header>
+
+		<nav class="links" aria-label="Personal links">
 			<ul>
 				<li><a href="mailto:empijei@gmail.com">mail</a></li>
 				<li><a href="https://github.com/empijei">code</a></li>
-				<li><a href="https://twitter.com/empijei">social</a></li>
+				<li><a href="https://bsky.app/profile/empijei.bsky.social">social</a></li>
 				<li><a href="https://blogtitle.github.io/authors/rob/">tech blog</a></li>
 				<!-- TODO <li><a href="https://empijei.github.io/talks.html">my talks</a></li>-->
 				<!-- TODO uncomment when done <li><a href="/websec.html">web security scroll</a></li>-->
 				<li><a href="https://empijei.github.io/cooking/index.html">cooking blog</a></li>
 				<li><a href="https://empijei.github.io/podcast.html">podcast</a></li>
 			</ul>
-		</div>
-	</div>
+		</nav>
+
+		<section class="apps" aria-labelledby="apps-heading">
+			<h2 class="apps-heading" id="apps-heading">Apps</h2>
+			<ul class="app-grid">
+				<li>
+					<a class="app-card" href="apps/colorfix/index.html">
+						<div class="app-card-header">
+							<span class="app-icon" aria-hidden="true">
+								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<circle cx="13.5" cy="6.5" r="2.5"/>
+									<circle cx="17.5" cy="10.5" r="2.5"/>
+									<circle cx="8.5" cy="7.5" r="2.5"/>
+									<circle cx="6.5" cy="12.5" r="2.5"/>
+									<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>
+								</svg>
+							</span>
+							<span class="app-title">colorfix</span>
+							<span class="app-arrow" aria-hidden="true">↗</span>
+						</div>
+						<p class="app-blurb">
+							Screen-calibrated color vision deficiency test with live WebGL2 preview and personalized GLSL correction shader export.
+						</p>
+					</a>
+				</li>
+				<li>
+					<a class="app-card" href="apps/identigen/index.html">
+						<div class="app-card-header">
+							<span class="app-icon" aria-hidden="true">
+								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<rect x="2" y="4" width="20" height="16" rx="2"/>
+									<circle cx="8.5" cy="10.5" r="2"/>
+									<path d="M5.5 16a3 3 0 0 1 6 0"/>
+									<line x1="14.5" y1="9.5" x2="18.5" y2="9.5"/>
+									<line x1="14.5" y1="13.5" x2="18.5" y2="13.5"/>
+								</svg>
+							</span>
+							<span class="app-title">identigen</span>
+							<span class="app-arrow" aria-hidden="true">↗</span>
+						</div>
+						<p class="app-blurb">
+							Generate realistic, valid fake Italian identities (Codice Fiscale, Partita IVA, IBAN, and documents) for software testing.
+						</p>
+					</a>
+				</li>
+				<!-- Add more apps here:
+				<li>
+					<a class="app-card" href="apps/my-app/index.html">
+						<div class="app-card-header">
+							<span class="app-icon" aria-hidden="true">⚡</span>
+							<span class="app-title">app name</span>
+							<span class="app-arrow" aria-hidden="true">↗</span>
+						</div>
+						<p class="app-blurb">Short description of what the app does.</p>
+					</a>
+				</li>
+				-->
+			</ul>
+		</section>
+	</main>
 </body>
-<!-- The style for this page is shamelessly stolen from mvdan.cc -->
 
 </html>
