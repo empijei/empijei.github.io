@@ -1,9 +1,0 @@
-{
-  "name": "Wavescape",
-  "short_name": "Wavescape",
-  "description": "Sculpt a live mathematical wave to pilot an electron through minimalist geometric circuits.",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0d0a1a",
-  "theme_color": "#2c2459"
-}
