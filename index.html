@@ -153,13 +153,13 @@
 		.app-card:hover,
 		.app-card:focus-visible {
 			background-color: var(--surface-hover);
-			border-color: var(--cyan);
+			border-color: var(--app-accent, var(--cyan));
 			transform: translateY(-1px);
 			outline: none;
 		}
 
 		.app-card:focus-visible {
-			box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--cyan);
+			box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--app-accent, var(--cyan));
 		}
 
 		.app-card-header {
@@ -172,11 +172,41 @@
 			width: 32px;
 			height: 32px;
 			border-radius: 7px;
-			background-color: rgba(0, 173, 216, 0.12);
-			color: var(--cyan-light);
+			background-color: var(--app-accent-bg, rgba(0, 173, 216, 0.12));
+			color: var(--app-accent, var(--cyan-light));
 			display: grid;
 			place-items: center;
 			flex-shrink: 0;
+		}
+
+		.app-colorfix {
+			--app-accent: #f472b6;
+			--app-accent-bg: rgba(244, 114, 182, 0.15);
+		}
+
+		.app-identigen {
+			--app-accent: #60a5fa;
+			--app-accent-bg: rgba(96, 165, 250, 0.15);
+		}
+
+		.app-valigiami {
+			--app-accent: #fbbf24;
+			--app-accent-bg: rgba(251, 191, 36, 0.15);
+		}
+
+		.app-wavescape {
+			--app-accent: #c084fc;
+			--app-accent-bg: rgba(192, 132, 252, 0.15);
+		}
+
+		.app-wapty {
+			--app-accent: #f87171;
+			--app-accent-bg: rgba(248, 113, 113, 0.15);
+		}
+
+		.app-sanitizer {
+			--app-accent: #34d399;
+			--app-accent-bg: rgba(52, 211, 153, 0.15);
 		}
 
 		.app-title {
@@ -194,7 +224,7 @@
 
 		.app-card:hover .app-arrow,
 		.app-card:focus-visible .app-arrow {
-			color: var(--cyan-light);
+			color: var(--app-accent, var(--cyan-light));
 			transform: translate(2px, -2px);
 		}
 
@@ -239,7 +269,7 @@
 			<h2 class="apps-heading" id="apps-heading">Apps</h2>
 			<ul class="app-grid">
 				<li>
-					<a class="app-card" href="/colorfix-ng/">
+					<a class="app-card app-colorfix" href="/colorfix-ng/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">
 								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -259,7 +289,7 @@
 					</a>
 				</li>
 				<li>
-					<a class="app-card" href="/identigen/">
+					<a class="app-card app-identigen" href="/identigen/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">
 								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -279,7 +309,7 @@
 					</a>
 				</li>
 				<li>
-					<a class="app-card" href="/valigiami-ng/">
+					<a class="app-card app-valigiami" href="/valigiami-ng/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">
 								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -298,7 +328,7 @@
 					</a>
 				</li>
 				<li>
-					<a class="app-card" href="/ggj17/">
+					<a class="app-card app-wavescape" href="/ggj17/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">
 								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -314,7 +344,7 @@
 					</a>
 				</li>
 				<li>
-					<a class="app-card" href="/web-proxy/">
+					<a class="app-card app-wapty" href="/web-proxy/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">
 								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -333,7 +363,7 @@
 					</a>
 				</li>
 				<li>
-					<a class="app-card" href="/go-html-sanitizer/">
+					<a class="app-card app-sanitizer" href="/go-html-sanitizer/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">
 								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -351,7 +381,7 @@
 				</li>
 				<!-- Add more apps here:
 				<li>
-					<a class="app-card" href="/my-app/">
+					<a class="app-card" href="/my-app/" target="_blank" rel="noopener noreferrer">
 						<div class="app-card-header">
 							<span class="app-icon" aria-hidden="true">⚡</span>
 							<span class="app-title">app name</span>
