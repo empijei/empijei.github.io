@@ -115,28 +115,39 @@
 			border-radius: 2px;
 		}
 
-		.apps {
+		.projects {
 			border-top: 1px solid var(--border);
 			padding-top: 2rem;
 		}
 
-		.apps-heading {
+		.projects-heading {
 			font-size: 0.8rem;
 			font-weight: 500;
 			text-transform: uppercase;
 			letter-spacing: 0.12em;
 			color: var(--text-muted);
-			margin-bottom: 1rem;
+			margin-bottom: 1.25rem;
 		}
 
-		.app-grid {
+		.project-group + .project-group {
+			margin-top: 1.75rem;
+		}
+
+		.project-group-heading {
+			font-size: 0.88rem;
+			font-weight: 500;
+			color: var(--text);
+			margin-bottom: 0.7rem;
+		}
+
+		.project-grid {
 			list-style: none;
 			display: grid;
 			grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 			gap: 0.9rem;
 		}
 
-		.app-card {
+		.project-card {
 			display: flex;
 			flex-direction: column;
 			gap: 0.65rem;
@@ -150,90 +161,95 @@
 			transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
 		}
 
-		.app-card:hover,
-		.app-card:focus-visible {
+		.project-card:hover,
+		.project-card:focus-visible {
 			background-color: var(--surface-hover);
-			border-color: var(--app-accent, var(--cyan));
+			border-color: var(--project-accent, var(--cyan));
 			transform: translateY(-1px);
 			outline: none;
 		}
 
-		.app-card:focus-visible {
-			box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--app-accent, var(--cyan));
+		.project-card:focus-visible {
+			box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--project-accent, var(--cyan));
 		}
 
-		.app-card-header {
+		.project-card-header {
 			display: flex;
 			align-items: center;
 			gap: 0.65rem;
 		}
 
-		.app-icon {
+		.project-icon {
 			width: 32px;
 			height: 32px;
 			border-radius: 7px;
-			background-color: var(--app-accent-bg, rgba(0, 173, 216, 0.12));
-			color: var(--app-accent, var(--cyan-light));
+			background-color: var(--project-accent-bg, rgba(0, 173, 216, 0.12));
+			color: var(--project-accent, var(--cyan-light));
 			display: grid;
 			place-items: center;
 			flex-shrink: 0;
 		}
 
-		.app-colorfix {
-			--app-accent: #f472b6;
-			--app-accent-bg: rgba(244, 114, 182, 0.15);
+		.project-garden {
+			--project-accent: #4ade80;
+			--project-accent-bg: rgba(74, 222, 128, 0.15);
 		}
 
-		.app-identigen {
-			--app-accent: #60a5fa;
-			--app-accent-bg: rgba(96, 165, 250, 0.15);
+		.project-colorfix {
+			--project-accent: #e06c75;
+			--project-accent-bg: rgba(224, 108, 117, 0.16);
 		}
 
-		.app-valigiami {
-			--app-accent: #fbbf24;
-			--app-accent-bg: rgba(251, 191, 36, 0.15);
+		.project-identigen {
+			--project-accent: #3b82f6;
+			--project-accent-bg: rgba(59, 130, 246, 0.16);
 		}
 
-		.app-wavescape {
-			--app-accent: #c084fc;
-			--app-accent-bg: rgba(192, 132, 252, 0.15);
+		.project-valigiami {
+			--project-accent: #2dd4bf;
+			--project-accent-bg: rgba(45, 212, 191, 0.15);
 		}
 
-		.app-wapty {
-			--app-accent: #f87171;
-			--app-accent-bg: rgba(248, 113, 113, 0.15);
+		.project-wavescape {
+			--project-accent: #22d3ee;
+			--project-accent-bg: rgba(34, 211, 238, 0.15);
 		}
 
-		.app-sanitizer {
-			--app-accent: #34d399;
-			--app-accent-bg: rgba(52, 211, 153, 0.15);
+		.project-wapty {
+			--project-accent: #60a5fa;
+			--project-accent-bg: rgba(96, 165, 250, 0.15);
 		}
 
-		.app-cookbook {
-			--app-accent: #fb923c;
-			--app-accent-bg: rgba(251, 146, 60, 0.15);
+		.project-sanitizer {
+			--project-accent: #00add8;
+			--project-accent-bg: rgba(0, 173, 216, 0.15);
 		}
 
-		.app-title {
+		.project-cookbook {
+			--project-accent: #d4956a;
+			--project-accent-bg: rgba(212, 149, 106, 0.16);
+		}
+
+		.project-title {
 			font-size: 1rem;
 			font-weight: 500;
 			color: var(--text);
 			flex: 1;
 		}
 
-		.app-arrow {
+		.project-arrow {
 			color: var(--text-muted);
 			font-size: 0.95rem;
 			transition: color 0.15s ease, transform 0.15s ease;
 		}
 
-		.app-card:hover .app-arrow,
-		.app-card:focus-visible .app-arrow {
-			color: var(--app-accent, var(--cyan-light));
+		.project-card:hover .project-arrow,
+		.project-card:focus-visible .project-arrow {
+			color: var(--project-accent, var(--cyan-light));
 			transform: translate(2px, -2px);
 		}
 
-		.app-blurb {
+		.project-blurb {
 			font-family: var(--font-sans);
 			font-size: 0.9rem;
 			line-height: 1.5;
@@ -241,8 +257,8 @@
 		}
 
 		@media (prefers-reduced-motion: reduce) {
-			.app-card,
-			.app-arrow,
+			.project-card,
+			.project-arrow,
 			nav.links a {
 				transition: none;
 			}
@@ -269,150 +285,198 @@
 			</ul>
 		</nav>
 
-		<section class="apps" aria-labelledby="apps-heading">
-			<h2 class="apps-heading" id="apps-heading">Apps</h2>
-			<ul class="app-grid">
-				<li>
-					<a class="app-card app-colorfix" href="/colorfix-ng/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<circle cx="13.5" cy="6.5" r="2.5"/>
-									<circle cx="17.5" cy="10.5" r="2.5"/>
-									<circle cx="8.5" cy="7.5" r="2.5"/>
-									<circle cx="6.5" cy="12.5" r="2.5"/>
-									<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>
-								</svg>
-							</span>
-							<span class="app-title">colorfix</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Screen-calibrated color vision deficiency test with live WebGL2 preview and personalized GLSL correction shader export.
-						</p>
-					</a>
-				</li>
-				<li>
-					<a class="app-card app-identigen" href="/identigen/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<rect x="2" y="4" width="20" height="16" rx="2"/>
-									<circle cx="8.5" cy="10.5" r="2"/>
-									<path d="M5.5 16a3 3 0 0 1 6 0"/>
-									<line x1="14.5" y1="9.5" x2="18.5" y2="9.5"/>
-									<line x1="14.5" y1="13.5" x2="18.5" y2="13.5"/>
-								</svg>
-							</span>
-							<span class="app-title">identigen</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Generate realistic, valid fake Italian identities (Codice Fiscale, Partita IVA, IBAN, and documents) for software testing.
-						</p>
-					</a>
-				</li>
-				<li>
-					<a class="app-card app-valigiami" href="/valigiami-ng/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<rect x="3" y="7" width="18" height="13" rx="2"/>
-									<path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
-									<line x1="8" y1="7" x2="8" y2="20"/>
-									<line x1="16" y1="7" x2="16" y2="20"/>
-								</svg>
-							</span>
-							<span class="app-title">valigiami</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Travel luggage checklist generator tailored to your trip's weather, dates, style, and activities.
-						</p>
-					</a>
-				</li>
-				<li>
-					<a class="app-card app-wavescape" href="/ggj17/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<path d="M2 12C4.5 2 9.5 2 12 12s7.5 10 10 0"/>
-								</svg>
-							</span>
-							<span class="app-title">wavescape</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Videogame where you sculpt a live mathematical wave to pilot an electron through minimalist geometric circuits.
-						</p>
-					</a>
-				</li>
-				<li>
-					<a class="app-card app-wapty" href="/web-proxy/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<path d="M8 3 4 7l4 4"/>
-									<path d="M4 7h16"/>
-									<path d="m16 21 4-4-4-4"/>
-									<path d="M20 17H4"/>
-								</svg>
-							</span>
-							<span class="app-title">wapty</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Web proxy for inspecting, intercepting, and debugging HTTP requests and responses.
-						</p>
-					</a>
-				</li>
-				<li>
-					<a class="app-card app-sanitizer" href="/go-html-sanitizer/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-									<path d="m9 12 2 2 4-4"/>
-								</svg>
-							</span>
-							<span class="app-title">Go HTML Sanitizer</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Go HTML sanitizer for stripping unsafe markup and preventing XSS and other injections in untrusted HTML.
-						</p>
-					</a>
-				</li>
-				<li>
-					<a class="app-card app-cookbook" href="/cooking-blog-sources" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">
-								<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/>
-									<path d="M6 17h12"/>
-								</svg>
-							</span>
-							<span class="app-title">cookbook</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">
-							Personal collection of recipes by category and tags—recipes for who cooks, not for who writes them.
-						</p>
-					</a>
-				</li>
-				<!-- Add more apps here:
-				<li>
-					<a class="app-card" href="/my-app/" target="_blank" rel="noopener noreferrer">
-						<div class="app-card-header">
-							<span class="app-icon" aria-hidden="true">⚡</span>
-							<span class="app-title">app name</span>
-							<span class="app-arrow" aria-hidden="true">↗</span>
-						</div>
-						<p class="app-blurb">Short description of what the app does.</p>
-					</a>
-				</li>
-				-->
-			</ul>
+		<section class="projects" aria-labelledby="projects-heading">
+			<h2 class="projects-heading" id="projects-heading">Projects</h2>
+
+			<section class="project-group" aria-labelledby="projects-security">
+				<h3 class="project-group-heading" id="projects-security">Security</h3>
+				<ul class="project-grid">
+					<li>
+						<a class="project-card project-garden" href="/garden/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+										<path d="M4 21v-9l2-2.5L8 12v9z" fill="currentColor"/>
+										<path d="M10 21V9.5L12 7l2 2.5V21z" fill="currentColor"/>
+										<path d="M16 21v-9l2-2.5L20 12v9z" fill="currentColor"/>
+										<rect x="3" y="13.5" width="18" height="1.8" rx="0.9" fill="currentColor" fill-opacity="0.85"/>
+										<rect x="3" y="17.2" width="18" height="1.8" rx="0.9" fill="currentColor" fill-opacity="0.85"/>
+										<path d="M12 6.5c0-2.3 1.8-3.8 4.2-3.8 0 2.3-1.7 3.8-4.2 3.8z" fill="#7fc4e8"/>
+										<path d="M12 6.5c0-1.8-1.3-3-3.1-3 0 1.7 1.3 3 3.1 3z" fill="currentColor" fill-opacity="0.75"/>
+									</svg>
+								</span>
+								<span class="project-title">garden</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Hardened, zero-dependency replacement for the Go standard library with compile-time trust boundaries, safe defaults, and static enforcement.
+							</p>
+						</a>
+					</li>
+					<li>
+						<a class="project-card project-sanitizer" href="/go-html-sanitizer/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+										<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+										<path d="M9.2 9.5 7 11.75 9.2 14"/>
+										<path d="M14.8 9.5 17 11.75 14.8 14"/>
+										<path d="M13 8.5 11 15"/>
+									</svg>
+								</span>
+								<span class="project-title">Go HTML Sanitizer</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Go HTML sanitizer for stripping unsafe markup and preventing XSS and other injections in untrusted HTML.
+							</p>
+						</a>
+					</li>
+					<li>
+						<a class="project-card project-wapty" href="/web-proxy/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+										<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+										<path d="M8.5 9.5h7"/>
+										<path d="M13.5 7.5l2 2-2 2"/>
+										<path d="M15.5 14.5h-7"/>
+										<path d="M10.5 12.5l-2 2 2 2"/>
+									</svg>
+								</span>
+								<span class="project-title">wapty</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Web proxy for inspecting, intercepting, and debugging HTTP requests and responses.
+							</p>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+			<section class="project-group" aria-labelledby="projects-utilities">
+				<h3 class="project-group-heading" id="projects-utilities">Utilities</h3>
+				<ul class="project-grid">
+					<li>
+						<a class="project-card project-colorfix" href="/colorfix-ng/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+										<path d="M12 3a9 9 0 0 0 0 18Z" fill="#cc5860"/>
+										<path d="M12 3a9 9 0 0 1 0 18Z" fill="#38a886"/>
+										<circle cx="12" cy="12" r="3.8" fill="#eceff4"/>
+									</svg>
+								</span>
+								<span class="project-title">colorfix</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Screen-calibrated color vision deficiency test with live WebGL2 preview and personalized GLSL correction shader export.
+							</p>
+						</a>
+					</li>
+					<li>
+						<a class="project-card project-identigen" href="/identigen/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+										<rect x="3" y="3.5" width="5.5" height="2" rx="1" fill="#009246"/>
+										<rect x="9.25" y="3.5" width="5.5" height="2" rx="1" fill="#eceff4"/>
+										<rect x="15.5" y="3.5" width="5.5" height="2" rx="1" fill="#ce2b37"/>
+										<circle cx="8.5" cy="12" r="2.6" fill="currentColor"/>
+										<path d="M4.2 19c0-2.4 1.9-4 4.3-4s4.3 1.6 4.3 4" fill="currentColor"/>
+										<rect x="14.5" y="10" width="6.5" height="1.8" rx="0.9" fill="currentColor" fill-opacity="0.75"/>
+										<rect x="14.5" y="13.2" width="5" height="1.8" rx="0.9" fill="currentColor" fill-opacity="0.75"/>
+										<rect x="14.5" y="16.4" width="6.5" height="1.8" rx="0.9" fill="currentColor" fill-opacity="0.55"/>
+									</svg>
+								</span>
+								<span class="project-title">identigen</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Generate realistic, valid fake Italian identities (Codice Fiscale, Partita IVA, IBAN, and documents) for software testing.
+							</p>
+						</a>
+					</li>
+					<li>
+						<a class="project-card project-valigiami" href="/valigiami-ng/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+										<path d="M8.5 6.5V5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/>
+										<rect x="4" y="6.5" width="16" height="12.5" rx="2.5"/>
+										<line x1="8.5" y1="6.5" x2="8.5" y2="19"/>
+										<line x1="15.5" y1="6.5" x2="15.5" y2="19"/>
+										<circle cx="7.5" cy="21" r="1.2" fill="currentColor" stroke="none"/>
+										<circle cx="16.5" cy="21" r="1.2" fill="currentColor" stroke="none"/>
+									</svg>
+								</span>
+								<span class="project-title">valigiami</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Travel luggage checklist generator tailored to your trip's weather, dates, style, and activities.
+							</p>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+			<section class="project-group" aria-labelledby="projects-fun">
+				<h3 class="project-group-heading" id="projects-fun">Fun</h3>
+				<ul class="project-grid">
+					<li>
+						<a class="project-card project-wavescape" href="/ggj17/" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+										<line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="2 2"/>
+										<path d="M2 12C4.5 5 9.5 5 12 12s7.5 7 10 0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+										<circle cx="12" cy="12" r="4" fill="currentColor" fill-opacity="0.28"/>
+										<circle cx="12" cy="12" r="2" fill="#eceff4"/>
+									</svg>
+								</span>
+								<span class="project-title">wavescape</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Videogame where you sculpt a live mathematical wave to pilot an electron through minimalist geometric circuits.
+							</p>
+						</a>
+					</li>
+					<li>
+						<a class="project-card project-cookbook" href="/cooking-blog-sources" target="_blank" rel="noopener noreferrer">
+							<div class="project-card-header">
+								<span class="project-icon" aria-hidden="true">
+									<svg width="18" height="18" viewBox="8 7 48 48" fill="none">
+										<path fill="currentColor" d="M21 38c-5.5 0-9-3.9-9-8.5 0-4.4 3.2-7.8 7.6-8.4 1.8-5.3 6.7-9.1 12.4-9.1s10.6 3.8 12.4 9.1c4.4.6 7.6 4 7.6 8.4 0 4.6-3.5 8.5-9 8.5v9.5c0 1.4-1.1 2.5-2.5 2.5h-17c-1.4 0-2.5-1.1-2.5-2.5V38z"/>
+										<rect x="21" y="42" width="22" height="3" rx="1.5" fill="var(--surface)" opacity="0.45"/>
+									</svg>
+								</span>
+								<span class="project-title">cookbook</span>
+								<span class="project-arrow" aria-hidden="true">↗</span>
+							</div>
+							<p class="project-blurb">
+								Personal collection of recipes by category and tags—recipes for who cooks, not for who writes them.
+							</p>
+						</a>
+					</li>
+				</ul>
+			</section>
+
+			<!-- Add more projects here:
+			<li>
+				<a class="project-card" href="/my-project/" target="_blank" rel="noopener noreferrer">
+					<div class="project-card-header">
+						<span class="project-icon" aria-hidden="true">⚡</span>
+						<span class="project-title">project name</span>
+						<span class="project-arrow" aria-hidden="true">↗</span>
+					</div>
+					<p class="project-blurb">Short description of what the project does.</p>
+				</a>
+			</li>
+			-->
 		</section>
 	</main>
 </body>
